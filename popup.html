@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <div class="titleRow">
+          <div class="brand">
+            <img class="logo" src="icons/icon48.png" alt="Contineo SGPA Predictor" />
+            <div>
+              <div class="title">Contineo SGPA Predictor</div>
+              <div id="subtitle" class="subtitle">Performance Overview</div>
+            </div>
+          </div>
+          <div id="statusBadge" class="badge neutral">Idle</div>
+        </div>
+
+      <div class="body">
+        <div class="section">
+          <div class="sectionTitle">Select Your Branch and Semester</div>
+          <div class="actions" style="gap:8px">
+            <select id="branchSelect" class="btn ghost" style="flex:1;height:38px">
+              <option value="">Branch</option>
+            </select>
+            <select id="semSelect" class="btn ghost" style="flex:1;height:38px">
+              <option value="">Semester</option>
+            </select>
+          </div>
+          <div class="help" style="margin-top:8px">
+            Select your branch and semester properly otherwise SGPA calculation may be incorrect.
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="calculate" class="btn primary">Calculate</button>
+          <button id="clear" class="btn ghost">Clear</button>
+        </div>
+
+        <div class="section">
+          <div class="kpi">
+            <div>
+              <div class="kpiLabel">Your SGPA</div>
+              <div id="cgpaValue" class="kpiValue">—</div>
+            </div>
+            <div style="text-align:right">
+              <div class="kpiLabel">Status</div>
+              <div id="result" style="font-size:12px;font-weight:800">Ready</div>
+            </div>
+          </div>
+
+          <div class="progressWrap">
+            <div class="progressBar"><div id="progressFill" class="progressFill"></div></div>
+            <div class="progressMeta">
+              <div id="progressLeft">0/0</div>
+              <div id="progressRight">—</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="sectionTitle">
+            <div>Subject-wise marks (Out of 100)</div>
+            <div id="lastUpdated"> </div>
+          </div>
+          <div id="marks" class="marks">
+            <div class="markRow">
+              <div class="markName" style="color:rgba(255,255,255,0.62)">Marks will appear here.</div>
+              <div class="markValue" style="color:rgba(255,255,255,0.62)"> </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="help">
+          Tip: Keep the Contineo dashboard tab open while it runs. If it gets stuck, refresh dashboard and try again.
+        </div>
+
+        <div class="footer">
+          Made with <span class="heart" aria-label="love">&#10084;</span> by Alok Shukla
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="curriculum.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+Privacy Policy – Contineo SGPA Predictor
+
+This extension does not collect, store, or transmit any personal or academic data
+outside the user’s browser.
+
+All calculations are performed locally on the user’s device.
+No data is sent to any external server.
+
+The extension only accesses the Contineo student portal page
+(https://crce-students.contineo.in/) when the user manually clicks “Calculate”.
+
+No ads, tracking, or analytics are used.

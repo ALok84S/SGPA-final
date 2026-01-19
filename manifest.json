@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "Contineo SGPA Predictor",
+  "version": "1.0.0",
+  "description": "Auto-scrape CIE marks from Contineo and estimate SGPA.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "https://crce-students.contineo.in/*"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "browser_action": {
+    "default_title": "SGPA Predictor",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
